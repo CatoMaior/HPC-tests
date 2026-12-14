@@ -1,7 +1,22 @@
+# Compiled binaries
 isingCuda
 isingVanilla
 sumVectorsVanilla
 sumVectorsCuda
+*.o
+*.out
+
+# LaTeX build artifacts
 Relazione/relazione*
 !Relazione/relazione.pdf
 !Relazione/relazione.tex
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -14,3 +14,7 @@ sumVectorsCuda: sumVectorsCuda.cu
 
 Relazione/relazione.pdf: Relazione/relazione.tex
 	cd Relazione && pdflatex relazione.tex
+
+.PHONY: clean
+clean:
+	rm -f isingVanilla isingCuda sumVectorsVanilla sumVectorsCuda
